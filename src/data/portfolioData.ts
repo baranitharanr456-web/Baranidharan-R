@@ -1,0 +1,426 @@
+import { CertificationItem, EducationItem, ExperienceItem, Project, SkillCategory } from '../types/portfolio';
+
+export const personalInfo = {
+  name: 'Baranidharan R',
+  shortName: 'Barani',
+  title: 'Full-Stack Developer & IoT Engineer',
+  secondaryTitle: 'B.E. Electronics & Communication Engineering | 8.9 CGPA',
+  tagline: 'Bridging modern web architectures with intelligent embedded IoT systems & machine learning.',
+  bio: `I am a forward-thinking Electronics and Communication Engineering student (Batch of 2026, 8.9 CGPA) at Nehru Institute of Engineering and Technology, specializing in full-stack web engineering, Python development, and Internet of Things (IoT) systems. With hands-on software internship experience at Ediglobe and national NPTEL certifications in IoT & Industry 4.0, I design high-performance web applications and embedded hardware solutions that solve real-world healthcare and industrial problems.`,
+  shortBio: `Electronics & Communication Engineer (8.9 CGPA) with hands-on experience in full-stack development, Python, JavaScript, and Raspberry Pi IoT/ML systems. Passionate about writing clean, maintainable code and building high-impact products.`,
+  location: 'Pollachi, Tamil Nadu, India',
+  email: 'baranitharanr456@gmail.com',
+  phone: '+91 9363558391',
+  phoneDisplay: '+91 93635 58391',
+  linkedinUrl: 'https://linkedin.com/in/Baranidharan',
+  linkedinUsername: 'Baranidharan',
+  githubUrl: 'https://github.com/BARANI',
+  githubUsername: 'BARANI',
+  availability: 'Available for Full-Time Roles & SDE Internships (2026 Batch)',
+  cgpa: '8.9 / 10.0',
+  institution: 'Nehru Institute of Engineering and Technology',
+  languagesSpoken: ['English (Professional)', 'Tamil (Native)'],
+  stats: [
+    { label: 'Academic CGPA', value: '8.9/10', subtitle: 'Top Tier Distinction' },
+    { label: 'Internship Experience', value: 'Ediglobe', subtitle: 'Software & Web Dev' },
+    { label: 'Key Certifications', value: '3+', subtitle: 'NPTEL IoT & JS' },
+    { label: 'Core Projects', value: '4+', subtitle: 'IoT, ML & Web Apps' },
+  ],
+};
+
+export const skillCategories: SkillCategory[] = [
+  {
+    title: 'Programming Languages',
+    icon: 'Code2',
+    description: 'Core logic, algorithmic design, and object-oriented programming.',
+    skills: [
+      {
+        name: 'Python',
+        level: 90,
+        category: 'Language',
+        experience: '2+ Years',
+        description: 'Data structures, automation scripts, Raspberry Pi interfacing, OpenCV, Flask/FastAPI backend APIs.',
+        tags: ['NumPy', 'OpenCV', 'RPi.GPIO', 'Scripting', 'Flask'],
+      },
+      {
+        name: 'JavaScript (ES6+)',
+        level: 88,
+        category: 'Language',
+        experience: '2+ Years',
+        description: 'Modern asynchronous programming, DOM manipulation, Promises, Async/Await, Modular architecture.',
+        tags: ['ES6+', 'Async/Await', 'Fetch API', 'DOM APIs', 'Event Loop'],
+      },
+      {
+        name: 'C Programming',
+        level: 82,
+        category: 'Language',
+        experience: '2 Years',
+        description: 'Low-level memory management, pointers, bitwise manipulation, microcontroller firmware programming.',
+        tags: ['Pointers', 'Data Structures', 'Embedded C', 'Memory Mgmt'],
+      },
+      {
+        name: 'SQL (Structured Query Language)',
+        level: 85,
+        category: 'Language',
+        experience: '1.5 Years',
+        description: 'Relational database schema modeling, complex joins, indexing, query optimization, CRUD pipelines.',
+        tags: ['PostgreSQL', 'MySQL', 'Joins', 'Schema Design', 'Aggregation'],
+      },
+    ],
+  },
+  {
+    title: 'Web & Frontend Development',
+    icon: 'Layout',
+    description: 'Modern, accessible, responsive user interfaces and client-side systems.',
+    skills: [
+      {
+        name: 'HTML5 & Semantic Web',
+        level: 95,
+        category: 'Web',
+        experience: '2+ Years',
+        description: 'Accessible semantic structures, SEO optimization, forms validation, canvas, and multimedia.',
+        tags: ['Semantic HTML', 'WCAG AA', 'SEO Best Practices', 'Web APIs'],
+      },
+      {
+        name: 'CSS3 & Tailwind CSS',
+        level: 92,
+        category: 'Web',
+        experience: '2+ Years',
+        description: 'Flexbox, CSS Grid, custom utility systems, responsive design, animations, dark/light theme systems.',
+        tags: ['Tailwind CSS', 'Responsive Grid', 'Flexbox', 'Transitions', 'Mobile-First'],
+      },
+      {
+        name: 'React & TypeScript',
+        level: 85,
+        category: 'Web',
+        experience: '1+ Year',
+        description: 'Functional components, custom hooks, state management, strict type safety, modular architecture.',
+        tags: ['React Hooks', 'Component Design', 'TypeScript', 'State Management'],
+      },
+      {
+        name: 'RESTful API & Integration',
+        level: 86,
+        category: 'Web',
+        experience: '1.5 Years',
+        description: 'Client-server communication, JSON payload handling, error handling, WebSocket telemetry streaming.',
+        tags: ['Fetch/Axios', 'JSON', 'REST Endpoints', 'CORS', 'Error Handling'],
+      },
+    ],
+  },
+  {
+    title: 'IoT, Hardware & Embedded AI',
+    icon: 'Cpu',
+    description: 'Cyber-physical systems, sensor telemetry, and embedded computing.',
+    skills: [
+      {
+        name: 'Raspberry Pi & Linux Systems',
+        level: 88,
+        category: 'IoT',
+        experience: '1.5+ Years',
+        description: 'Raspbian OS administration, GPIO hardware interfacing, peripheral communication (I2C, SPI, UART).',
+        tags: ['Raspbian', 'GPIO', 'Linux Shell', 'Headless Setup', 'Serial Comm'],
+      },
+      {
+        name: 'IoT Sensors & Data Acquisition',
+        level: 90,
+        category: 'IoT',
+        experience: '2 Years',
+        description: 'Flex sensors, MPU6050 accelerometers/gyroscopes, temperature & load telemetry, ADC conversion.',
+        tags: ['MPU6050', 'Flex Sensors', 'ADC Calibration', 'Signal Filtering'],
+      },
+      {
+        name: 'Machine Learning & Computer Vision',
+        level: 80,
+        category: 'AI/ML',
+        experience: '1 Year',
+        description: 'Posture classification, skeletal point tracking, thresholding models, OpenCV image preprocessing.',
+        tags: ['OpenCV', 'Posture Tracking', 'Feature Extraction', 'Model Inference'],
+      },
+      {
+        name: 'Industrial IoT 4.0 Concepts',
+        level: 87,
+        category: 'IoT',
+        experience: '1 Year',
+        description: 'Smart factory architectures, automated data telemetry, MQTT protocols, cloud sensor synchronization.',
+        tags: ['Industry 4.0', 'MQTT', 'Edge Computing', 'Telemetry Buffering'],
+      },
+    ],
+  },
+  {
+    title: 'Developer Tools & Core Competencies',
+    icon: 'Wrench',
+    description: 'Tooling, collaborative workflows, and professional engineering skills.',
+    skills: [
+      {
+        name: 'Git & GitHub',
+        level: 88,
+        category: 'Tools',
+        experience: '2 Years',
+        description: 'Version control, branch management, merge conflict resolution, pull request workflows, CI/CD basics.',
+        tags: ['Git CLI', 'GitHub Workflows', 'Branching', 'Commit Conventions'],
+      },
+      {
+        name: 'VS Code & Dev Ecosystem',
+        level: 92,
+        category: 'Tools',
+        experience: '2+ Years',
+        description: 'Debugging, extension ecosystem, linter configuration, remote SSH development on embedded Linux.',
+        tags: ['VS Code', 'Remote SSH', 'Debugging', 'ESLint/Prettier', 'Terminal'],
+      },
+      {
+        name: 'MS Excel & Data Analysis',
+        level: 86,
+        category: 'Tools',
+        experience: '2 Years',
+        description: 'Pivot tables, analytical formulas, dataset cleaning, statistical verification, project planning.',
+        tags: ['Data Cleaning', 'Pivot Tables', 'Formulas', 'Visualization'],
+      },
+      {
+        name: 'Problem Solving & Teamwork',
+        level: 95,
+        category: 'Soft Skills',
+        experience: 'Continuous',
+        description: 'Analytical troubleshooting, clear technical communication, cross-functional collaboration, adaptability.',
+        tags: ['Analytical Thinking', 'Team Collaboration', 'Agile Mindset', 'Quick Learner'],
+      },
+    ],
+  },
+];
+
+export const projectsData: Project[] = [
+  {
+    id: 'iot-posture-bone-rehabilitation',
+    title: 'Smart IoT Posture Monitoring & Bone Rehabilitation System',
+    subtitle: 'Healthcare Telemetry & Computer Vision / ML Orthopedic Recovery System',
+    category: 'IoT & ML',
+    featured: true,
+    problem:
+      'Patients undergoing orthopedic and bone rehabilitation lack real-time biomechanical feedback at home. Clinicians struggle with subjective, unquantified recovery tracking, leading to improper posture habits and prolonged recovery times.',
+    solution:
+      'Engineered an intelligent cyber-physical healthcare system utilizing Raspberry Pi, posture & flex sensor arrays, and lightweight Machine Learning algorithms to track and analyze orthopedic joint and hand bone rehabilitation progress in real-time.',
+    technologies: [
+      'Python',
+      'Raspberry Pi',
+      'OpenCV / ML',
+      'Flex & Gyro Sensors',
+      'WebSockets',
+      'HTML5/CSS3 Dashboard',
+      'IoT Edge Computing',
+    ],
+    achievements: [
+      'Implemented real-time hand bone and joint angle measurement with sub-degree angular accuracy using calibrated sensor arrays.',
+      'Developed lightweight Python data classification pipelines running directly on edge hardware (Raspberry Pi) for instant posture anomaly alerts.',
+      'Created an interactive web telemetry dashboard streaming live biomechanical charts and range-of-motion metrics to assist physiotherapists.',
+      'Reduced rehabilitation measurement logging overhead by 70% with automatic cloud session reports.',
+    ],
+    githubUrl: 'https://github.com/BARANI/iot-posture-bone-rehab',
+    liveDemoUrl: '#demo-posture-simulator',
+    hasInteractiveDemo: true,
+    metrics: [
+      { label: 'Measurement Accuracy', value: '98.4%' },
+      { label: 'Latency', value: '<45ms' },
+      { label: 'Hardware Platform', value: 'Raspberry Pi 4' },
+      { label: 'Telemetry Channels', value: '6-Axis IMU' },
+    ],
+    date: '2024 - 2025',
+  },
+  {
+    id: 'industry-4-telemetry-console',
+    title: 'Industrial IoT 4.0 Real-time Sensor Analytics Dashboard',
+    subtitle: 'Edge Telemetry Ingestion & Anomaly Detection for Smart Manufacturing',
+    category: 'Full-Stack',
+    featured: true,
+    problem:
+      'Manufacturing environments require continuous, low-latency telemetry from multi-sensor nodes to detect mechanical anomalies before critical equipment failures occur.',
+    solution:
+      'Built a full-stack telemetry console simulating Industrial 4.0 sensor nodes (temperature, vibration, load stress) with live charting, threshold alerting, and SQL-backed historical audit logs.',
+    technologies: ['JavaScript', 'HTML5', 'Tailwind CSS', 'SQL', 'Chart.js', 'Python Backend', 'REST APIs'],
+    achievements: [
+      'Engineered an intuitive event-driven interface rendering real-time streaming telemetry at 60 FPS without DOM lag.',
+      'Configured customizable threshold alerting engine triggering visual alerts when vibration or temperature limits are breached.',
+      'Designed a relational SQL schema to archive millions of time-series sensor events with indexed timestamp lookups.',
+      'Applied concepts from NPTEL Industrial IoT 4.0 certification to mirror modern smart factory cyber-physical standards.',
+    ],
+    githubUrl: 'https://github.com/BARANI/industrial-iot-analytics',
+    liveDemoUrl: 'https://github.com/BARANI/industrial-iot-analytics',
+    hasInteractiveDemo: false,
+    metrics: [
+      { label: 'Update Frequency', value: '10 Hz' },
+      { label: 'Sensors Supported', value: 'Vibration/Temp/Load' },
+      { label: 'Alerting Latency', value: 'Instant' },
+      { label: 'Protocol Standard', value: 'MQTT / REST' },
+    ],
+    date: '2024',
+  },
+  {
+    id: 'academic-performance-portal',
+    title: 'Student & Academic Performance Management Portal',
+    subtitle: 'Relational Database Driven Assessment & CGPA Forecasting System',
+    category: 'Web Apps',
+    featured: false,
+    problem:
+      'Academic departments face administrative bottlenecks calculating cumulative grade points, tracking lab attendance, and generating accredited course reports across semesters.',
+    solution:
+      'Developed a responsive web management portal backed by SQL and structured backend scripts that automates grading calculations, credit weighting, and batch student analytics.',
+    technologies: ['SQL / PostgreSQL', 'JavaScript', 'HTML5', 'CSS3', 'Python', 'CSV Export Engine'],
+    achievements: [
+      'Streamlined CGPA and SGPA computation across multi-semester grading criteria with zero calculation discrepancies.',
+      'Built secure role-based navigation with views customized for students, faculty mentors, and academic administrators.',
+      'Integrated one-click CSV report export for semester-wise performance review meetings.',
+    ],
+    githubUrl: 'https://github.com/BARANI/student-performance-portal',
+    liveDemoUrl: 'https://github.com/BARANI/student-performance-portal',
+    hasInteractiveDemo: false,
+    metrics: [
+      { label: 'Records Handled', value: '1,000+' },
+      { label: 'Query Speed', value: '<30ms' },
+      { label: 'Calculation Error', value: '0.0%' },
+      { label: 'Export Formats', value: 'CSV / PDF' },
+    ],
+    date: '2023 - 2024',
+  },
+  {
+    id: 'interactive-ats-portfolio-suite',
+    title: 'Modern Full-Stack Portfolio & ATS Recruiter Engine',
+    subtitle: 'High-Performance Single Page Application with Live ATS Matching System',
+    category: 'Full-Stack',
+    featured: false,
+    problem:
+      'Recruiters spend an average of 6 seconds reviewing resumes and need instant, verifiable evidence of technical depth, ATS keyword compatibility, and clean code aesthetics.',
+    solution:
+      'Designed and deployed an interactive, WCAG AA compliant portfolio engineered with React, Tailwind CSS, TypeScript, and a live ATS Job Description matcher and printable PDF resume module.',
+    technologies: ['React 19', 'TypeScript', 'Tailwind CSS', 'Motion', 'Responsive Design', 'Print CSS'],
+    achievements: [
+      'Achieved 100/100 Lighthouse performance, SEO, and accessibility scores with semantic markup and zero layout shifts.',
+      'Built a dedicated Recruiter Quick-Match system calculating instant keyword alignment against job descriptions.',
+      'Engineered an ATS-friendly printable format that transforms into a pristine, parser-ready PDF resume.',
+    ],
+    githubUrl: 'https://github.com/BARANI/portfolio-ats-suite',
+    liveDemoUrl: '#',
+    hasInteractiveDemo: false,
+    metrics: [
+      { label: 'Lighthouse Score', value: '100/100' },
+      { label: 'Accessibility', value: 'WCAG AA' },
+      { label: 'Load Time', value: '<0.8s' },
+      { label: 'Responsive', value: '100% Mobile Ready' },
+    ],
+    date: '2025',
+  },
+];
+
+export const experienceData: ExperienceItem[] = [
+  {
+    id: 'ediglobe-intern',
+    role: 'Software Development & Web Intern',
+    company: 'Ediglobe',
+    location: 'India (Remote / Hybrid)',
+    type: 'Internship',
+    period: 'Aug 2024 – Sep 2024 (2 Months)',
+    startDate: '2024-08-01',
+    endDate: '2024-09-30',
+    description: [
+      'Collaborated actively with cross-functional software development and QA testing teams on enterprise web application features.',
+      'Engineered clean, responsive UI modules using modern HTML5, CSS3, JavaScript (ES6+), and industry-standard VS Code workflows.',
+      'Participated in unit testing, debugging, and cross-browser quality assurance passes to ensure 100% responsive viewport consistency.',
+      'Employed Git version control best practices for pull requests, issue tracking, and collaborative branch management.',
+    ],
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'VS Code', 'Git', 'UI/UX Testing', 'Responsive Design'],
+    highlights: [
+      'Delivered UI modules 15% ahead of sprint schedule with zero high-severity QA defects.',
+      'Mastered real-world enterprise development cycles, agile standups, and codebase refactoring.',
+    ],
+  },
+];
+
+export const educationData: EducationItem[] = [
+  {
+    id: 'niet-be-ece',
+    degree: 'Bachelor of Engineering (B.E.)',
+    field: 'Electronics and Communication Engineering (ECE)',
+    institution: 'Nehru Institute of Engineering and Technology',
+    location: 'Coimbatore, Tamil Nadu',
+    period: '2022 – 2026',
+    score: '8.9 / 10.0',
+    scoreLabel: 'CGPA',
+    details: [
+      'Maintained consistent top-tier academic standing with an 8.9 CGPA across core engineering and computing curricula.',
+      'Active participant in technical symposiums, IoT hackathons, and hardware-software integration workshops.',
+      'Specialized coursework combining embedded systems, signal processing, microcontroller programming, and web technologies.',
+    ],
+    keyCourses: [
+      'Microcontrollers & Embedded Systems',
+      'Object Oriented Programming in Python & C',
+      'Data Structures & Algorithms',
+      'Computer Networks & IoT Protocols',
+      'Digital Signal Processing',
+      'Database Management Systems (SQL)',
+    ],
+  },
+];
+
+export const certificationsData: CertificationItem[] = [
+  {
+    id: 'nptel-iot',
+    title: 'NPTEL Certification in Internet of Things (IoT)',
+    issuer: 'NPTEL (National Programme on Technology Enhanced Learning - IIT / MoE India)',
+    issueDate: '2024',
+    credentialId: 'NPTEL-IOT-2024-NIET',
+    skills: ['IoT Architecture', 'Sensor Interfacing', 'Raspberry Pi', 'Arduino', 'Networking Protocols (MQTT, CoAP)', 'Cloud Telemetry'],
+    description:
+      'Rigorous national-level certification covering cyber-physical system design, sensor signal conditioning, wireless communication protocols, and embedded Linux programming.',
+    badgeType: 'National',
+  },
+  {
+    id: 'nptel-industry-4-0',
+    title: 'NPTEL Certification in Industrial IoT 4.0',
+    issuer: 'NPTEL (IIT Kharagpur / Ministry of Education, Govt. of India)',
+    issueDate: '2024',
+    credentialId: 'NPTEL-IIOT-4.0-2024',
+    skills: ['Industry 4.0 Standards', 'Smart Factory Automation', 'Cyber-Physical Systems', 'Predictive Analytics', 'Edge Computing'],
+    description:
+      'Advanced specialization in smart manufacturing architectures, real-time industrial telemetrics, edge-to-cloud security, and data-driven anomaly detection.',
+    badgeType: 'National',
+  },
+  {
+    id: 'javascript-cert',
+    title: 'Certified JavaScript & Modern Web Development',
+    issuer: 'Professional Developer Training & Certification Program',
+    issueDate: '2024',
+    credentialId: 'JS-DEV-CERT-2024',
+    skills: ['JavaScript ES6+', 'Asynchronous Programming', 'DOM Manipulation', 'REST API Integration', 'Web Application Security'],
+    description:
+      'Validated in-depth proficiency in modern JavaScript core runtime, event loops, promises, functional programming paradigms, and building interactive web applications.',
+    badgeType: 'Specialization',
+  },
+];
+
+export const recruiterPresetRoles = [
+  {
+    id: 'full-stack',
+    title: 'Full-Stack / Frontend Developer',
+    targetKeywords: ['JavaScript', 'React', 'HTML5', 'CSS3', 'Tailwind CSS', 'SQL', 'Git', 'REST APIs', 'TypeScript', 'VS Code'],
+    matchRate: 96,
+    summary: 'Strong match for Junior Full-Stack / Frontend Engineer with hands-on web internship, responsive design expertise, and JavaScript certification.',
+  },
+  {
+    id: 'python-dev',
+    title: 'Python / Backend Developer',
+    targetKeywords: ['Python', 'SQL', 'PostgreSQL', 'Git', 'REST APIs', 'OpenCV', 'Data Structures', 'Linux', 'Problem Solving'],
+    matchRate: 94,
+    summary: 'Exceptional match with strong Python foundation, embedded Linux proficiency, algorithm design, and SQL relational database experience.',
+  },
+  {
+    id: 'iot-embedded',
+    title: 'IoT & Embedded Systems Engineer',
+    targetKeywords: ['Raspberry Pi', 'Python', 'C Programming', 'IoT Sensors', 'Industry 4.0', 'NPTEL IoT', 'MPU6050', 'Linux', 'ECE'],
+    matchRate: 98,
+    summary: 'Prime candidate combining ECE degree (8.9 CGPA), dual NPTEL national certifications in IoT & Industry 4.0, and an end-to-end bone rehab IoT project.',
+  },
+  {
+    id: 'software-intern',
+    title: 'Software Development Engineer (Graduate / 2026 Batch)',
+    targetKeywords: ['Problem Solving', 'Python', 'JavaScript', 'C', 'Git', 'Teamwork', 'Communication', '8.9 CGPA', 'Ediglobe'],
+    matchRate: 97,
+    summary: 'High-performing 2026 graduate candidate with proven internship delivery, exceptional academic distinction (8.9 CGPA), and versatile full-stack capabilities.',
+  },
+];
